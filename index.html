@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pitch Ladder</title>
+<meta name="description" content="Pitch Ladder: slide your finger to hear any pitch. A clear, continuous pitch guide for singers.">
+<link rel="icon" href="icon-512.png">
+<style>
+:root{--bg:#e9ecf2;--surface:#fff;--fg:#1a1f2e;--muted:#5a6377;--line:#c3cad8;--accent:#a8650a}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1119;--surface:#171b27;--fg:#e8ebf3;--muted:#949db2;--line:#2c3345;--accent:#efb24a;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 16px 64px}
+header{display:flex;align-items:center;gap:16px}
+header img{width:72px;height:72px;border-radius:18px}
+h1{font-size:36px;line-height:1.1;margin:0;letter-spacing:-.02em}
+.tag{color:var(--muted);margin:4px 0 0}
+.shots{display:flex;gap:12px;overflow-x:auto;margin:28px 0;padding-bottom:6px}
+.shots img{height:360px;border-radius:14px;border:1px solid var(--line)}
+section{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 22px 18px;margin-top:20px}
+h2{font-size:20px;margin:18px 0 6px}
+ol li{margin:6px 0}
+a{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+.muted{color:var(--muted);font-size:14px}
+footer{margin-top:32px;color:var(--muted);font-size:14px}
+</style></head><body><main>
+<header><img src="icon-512.png" alt=""><div><h1>Pitch Ladder</h1><p class="tag">Slide your finger to hear any pitch. Built for singers.</p></div></header>
+
+<div class="shots">
+<img src="phone-1-glide-dark.png" alt="Gliding between notes with the cents readout">
+<img src="phone-2-major-scale-light.png" alt="G major scale with frequencies shown">
+<img src="phone-3-settings-dark.png" alt="Settings for sound, range and layers">
+<img src="phone-4-solfege-light.png" alt="Solfège note names">
+</div>
+
+<p>Instead of piano keys, the screen is a ladder of layers, one per semitone, each stamped with its note name. Hold a finger on a layer to hear its pitch for as long as you touch the screen. Slide up or down and the pitch glides with you, quieter between notes and full when you land exactly on one.</p>
+
+<section id="test">
+<h2>Help test Pitch Ladder</h2>
+<p>Pitch Ladder is in closed testing on Google Play before its public release. Testing needs an Android phone and a Google account.</p>
+<ol>
+<li>Ask the developer to add your Google account email to the tester list.</li>
+<li>Open the testing link below on your phone, signed in with that account, and tap <strong>Become a tester</strong>.</li>
+<li>Install Pitch Ladder from Google Play using the link on that page.</li>
+<li>Keep the app installed and stay in the test for at least <strong>14 days</strong>. Google requires this before the app can be released to everyone.</li>
+<li>Found a problem or have an idea? Leave private feedback on the app's Google Play page.</li>
+</ol>
+<p id="optin"><span class="muted">The testing link will appear here once testing opens.</span></p>
+</section>
+
+<footer><a href="privacy.html">Privacy policy</a> · Pitch Ladder works offline and collects no data.</footer>
+</main>
+<script>
+// Paste the closed-test opt-in link from Play Console (Testing > Closed testing > Testers > "Join on the web") here:
+const OPT_IN_URL = "";
+if (OPT_IN_URL) document.getElementById('optin').innerHTML = '<a class="btn" href="' + OPT_IN_URL + '">Join the test</a>';
+</script>
+</body></html>
